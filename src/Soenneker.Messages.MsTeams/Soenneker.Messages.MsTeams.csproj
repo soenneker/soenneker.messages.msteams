@@ -47,6 +47,6 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.Dtos.MsTeams.Card" Version="11.0.188" />
-        <PackageReference Include="Soenneker.Messages.Base" Version="11.0.1283" />
+        <PackageReference Include="Soenneker.Messages.Base" Version="11.0.1284" />
     </ItemGroup>
 </Project>
